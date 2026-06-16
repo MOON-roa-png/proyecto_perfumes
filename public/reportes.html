@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Reportes</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body onload="cargarReportes()">
+
+  <div class="contenedor">
+    <h1>Reportes del Inventario</h1>
+
+    <a href="menu.html">Volver al menú</a>
+
+    <div class="tarjetas">
+      <div class="tarjeta">
+        <h3>Total perfumes</h3>
+        <p id="totalPerfumes">0</p>
+      </div>
+
+      <div class="tarjeta">
+        <h3>Bajo stock</h3>
+        <p id="bajoStock">0</p>
+      </div>
+
+      <div class="tarjeta">
+        <h3>Valor inventario</h3>
+        <p id="valorInventario">0</p>
+      </div>
+    </div>
+
+    <h2>Gráfico de perfumes por marca</h2>
+    <canvas id="graficoMarcas"></canvas>
+
+    <h2>Perfumes con bajo stock</h2>
+
+    <input type="text" id="buscarBajoStock" placeholder="Buscar perfume..." onkeyup="filtrarTablaBajoStock()">
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Perfume</th>
+          <th>Marca</th>
+          <th>Stock</th>
+          <th>Stock mínimo</th>
+        </tr>
+      </thead>
+      <tbody id="tablaBajoStock"></tbody>
+    </table>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="/js/script.js"></script>
+</body>
+</html>

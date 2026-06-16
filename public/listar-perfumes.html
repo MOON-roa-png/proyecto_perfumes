@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Perfumes</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body onload="listarPerfumes()">
+
+  <div class="app">
+
+    <aside class="sidebar">
+      <div class="logo">
+        <div class="logo-icon">🧴</div>
+        <div>
+          <h2>Perfume</h2>
+          <span>INVENTARIO</span>
+        </div>
+      </div>
+
+      <nav class="menu">
+        <a href="menu.html">📊 Dashboard</a>
+        <a href="listar-perfumes.html" class="active">🧴 Perfumes</a>
+        <a href="crear-perfume.html">➕ Nuevo perfume</a>
+        <a href="actualizar-perfume.html">✏️ Actualizar</a>
+        <a href="eliminar-perfume.html">🗑️ Eliminar</a>
+        <a href="reportes.html">📄 Reportes</a>
+        <a href="login.html">🚪 Cerrar sesión</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h1>Perfumes</h1>
+          <p>Listado general de perfumes registrados</p>
+        </div>
+
+        <div class="user-box">
+          <strong>Hola, Luna</strong>
+          ADMIN
+        </div>
+      </header>
+
+      <section class="panel">
+        <div class="toolbar">
+          <input type="text" id="buscarPerfume" placeholder="Buscar perfume o marca..." onkeyup="filtrarPerfumes()">
+          <a class="boton" href="crear-perfume.html">+ Nuevo perfume</a>
+        </div>
+
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Nombre</th>
+              <th>Marca</th>
+              <th>Género</th>
+              <th>Concentración</th>
+              <th>ML</th>
+              <th>Precio</th>
+              <th>Stock</th>
+              <th>Stock mínimo</th>
+              <th>Descripción</th>
+            </tr>
+          </thead>
+
+          <tbody id="tablaPerfumes"></tbody>
+        </table>
+      </section>
+    </main>
+
+  </div>
+
+  <script src="/js/script.js"></script>
+</body>
+</html>

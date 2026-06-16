@@ -1,0 +1,27 @@
+{
+  "name": "proyecto_perfumes",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  "dev": "node js/server.js",
+  "start": "node js/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MOON-roa-png/proyecto_perfumes.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/MOON-roa-png/proyecto_perfumes/issues"
+  },
+  "homepage": "https://github.com/MOON-roa-png/proyecto_perfumes#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "oracledb": "^7.0.0"
+  }
+}

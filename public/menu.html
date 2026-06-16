@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard - Inventario de Perfumes</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body onload="cargarResumenDashboard()">
+
+  <div class="app">
+
+    <aside class="sidebar">
+      <div class="logo">
+        <div class="logo-icon">🧴</div>
+        <div>
+          <h2>Perfume</h2>
+          <span>INVENTARIO</span>
+        </div>
+      </div>
+
+      <nav class="menu">
+        <a href="menu.html" class="active">📊 Dashboard</a>
+        <a href="listar-perfumes.html">🧴 Perfumes</a>
+        <a href="crear-perfume.html">➕ Nuevo perfume</a>
+        <a href="actualizar-perfume.html">✏️ Actualizar</a>
+        <a href="eliminar-perfume.html">🗑️ Eliminar</a>
+        <a href="reportes.html">📄 Reportes</a>
+        <a href="login.html">🚪 Cerrar sesión</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h1>Dashboard</h1>
+          <p>Resumen general del inventario de perfumes</p>
+        </div>
+
+        <div class="user-box">
+          <strong>Hola, Luna</strong>
+          ADMIN
+        </div>
+      </header>
+
+      <section class="cards">
+        <div class="card purple">
+          <small>Total perfumes</small>
+          <h3 id="dashTotalPerfumes">0</h3>
+          <p>Productos registrados</p>
+        </div>
+
+        <div class="card blue">
+          <small>Marcas</small>
+          <h3 id="dashTotalMarcas">0</h3>
+          <p>Marcas registradas</p>
+        </div>
+
+        <div class="card yellow">
+          <small>Bajo stock</small>
+          <h3 id="dashBajoStock">0</h3>
+          <p>Requieren reposición</p>
+        </div>
+
+        <div class="card green">
+          <small>Valor inventario</small>
+          <h3 id="dashValorInventario">0</h3>
+          <p>Precio x stock</p>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Accesos rápidos</h2>
+        <a class="boton" href="listar-perfumes.html">Listar perfumes</a>
+        <a class="boton" href="crear-perfume.html">Registrar perfume</a>
+        <a class="boton" href="reportes.html">Ver reportes</a>
+      </section>
+    </main>
+
+  </div>
+
+  <script src="/js/script.js"></script>
+</body>
+</html>
